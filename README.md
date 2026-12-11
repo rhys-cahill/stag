@@ -1,3 +1,4 @@
+
 # Stag
 
 Stag is a job application assistant designed to make applying for jobs easier and less repetitive.
@@ -16,9 +17,12 @@ It gives you one central place to store your career information, CV, skills, qua
 
 ## Project status
 
-Early development. Currently building the homepage with HTML.
+Early development. The homepage HTML is complete and I'm now styling it with CSS.
 
 ## Running locally
 
-Open `frontend/index.html` in a web browser.
+Stag is in early development, so there's no working tool yet, only the homepage.
+To view it:
 
+1. Clone this repository
+2. Open `frontend/index.html` in a web browser
