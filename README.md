@@ -1,4 +1,3 @@
-
 # Stag
 
 Stag is a job application assistant designed to make applying for jobs easier and less repetitive.
