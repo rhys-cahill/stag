@@ -40,5 +40,17 @@ nav a {
 }
 
 .button:hover {
-    background-color: navy;
+    background-color: navy;  
+}
+
+footer{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-top: 40px;
+}
+
+footer a {
+    text-decoration: none;
+    color: black;
 }
