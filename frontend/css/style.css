@@ -1,14 +1,22 @@
+:root {
+    --background: #f7f8fa;
+    --text: #1f2937;
+    --accent: #2f6b4f;
+    --accent-hover: #24543e;
+    --muted: #6b7280;
+}
+
 .logo {
     font-size: 28px;
     font-weight: bold;
-    color: #2f6b4f;
+    color: var(--accent);
     text-decoration: none;
 }
 
 body {
-    background-color: #f7f8fa;
+    background-color: var(--background);
     font-family: Arial;
-    color: #1f2937;
+    color: var(--text);
     margin: 0;
     padding: 20px;
 }
@@ -28,19 +36,19 @@ nav ul {
 
 nav a {
     text-decoration: none;
-    color: #1f2937;
+    color: var(--text);
 }
 
 .button {
-    background-color: #2f6b4f ;
-    color: #f7f8fa;
+    background-color: var(--accent);
+    color: var(--background);
     text-decoration: none;
     padding: 10px 20px;
     border-radius: 6px;
 }
 
 .button:hover {
-    background-color: #24543e;  
+    background-color: var(--accent-hover);
 }
 
 footer {
@@ -52,9 +60,9 @@ footer {
 
 footer a {
     text-decoration: none;
-    color: #6b7280;
+    color: var(--muted);
 }
 
 footer p {
-    color: #6b7280;
+    color: var(--muted);
 }
