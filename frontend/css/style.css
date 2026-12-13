@@ -1,14 +1,14 @@
 .logo {
     font-size: 28px;
     font-weight: bold;
-    color: black;
+    color: #2f6b4f;
     text-decoration: none;
 }
 
 body {
-    background-color: grey;
+    background-color: #f7f8fa;
     font-family: Arial;
-    color: black;
+    color: #1f2937;
     margin: 0;
     padding: 20px;
 }
@@ -28,22 +28,22 @@ nav ul {
 
 nav a {
     text-decoration: none;
-    color: black;
+    color: #1f2937;
 }
 
 .button {
-    background-color: black;
-    color: white;
+    background-color: #2f6b4f ;
+    color: #f7f8fa;
     text-decoration: none;
     padding: 10px 20px;
     border-radius: 6px;
 }
 
 .button:hover {
-    background-color: navy;  
+    background-color: #24543e;  
 }
 
-footer{
+footer {
     display: flex;
     gap: 20px;
     align-items: center;
@@ -52,5 +52,9 @@ footer{
 
 footer a {
     text-decoration: none;
-    color: black;
+    color: #6b7280;
+}
+
+footer p {
+    color: #6b7280;
 }
