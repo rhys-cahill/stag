@@ -14,6 +14,18 @@ body.dark {
     --muted: #9ca3af;
 }
 
+.theme-toggle {
+    background-color: transparent;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font: inherit;
+
+}
+
+
 .logo {
     font-size: 28px;
     font-weight: bold;
@@ -41,6 +53,7 @@ nav ul {
     padding: 0;
     display: flex;
     gap: 20px;
+    align-items: center;
 }
 
 nav a {
