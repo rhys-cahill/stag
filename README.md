@@ -16,7 +16,7 @@ It gives you one central place to store your career information, CV, skills, qua
 
 ## Project status
 
-Early development. The homepage HTML is complete and I'm now styling it with CSS.
+The homepage is built and styled with CSS. Next step: adding interactivity with JavaScript.
 
 ## Running locally
 
