@@ -4,6 +4,12 @@ Stag is a job application assistant designed to make applying for jobs easier an
 
 It gives you one central place to store your career information, CV, skills, qualifications and work experience, then helps you reuse them when completing job applications.
 
+I'm building Stag as a learning project to teach myself full-stack development and cloud engineering. I'm learning each technology step by step as the project needs it, starting with HTML, CSS and JavaScript, then moving on to Python, databases, AI and AWS.
+
+## Live demo
+
+http://stag-site-rhys.s3-website.eu-north-1.amazonaws.com/
+
 ## Planned features
 
 - Store your career profile
@@ -16,7 +22,35 @@ It gives you one central place to store your career information, CV, skills, qua
 
 ## Project status
 
-The homepage is built and styled with CSS. Next step: adding interactivity with JavaScript.
+- What's done: homepage, CSS, JavaScript dark mode that's saved between visits, deployed to AWS S3
+- What's next: a career profile form
+
+## Roadmap
+
+1. **Homepage** – HTML, CSS and JavaScript 
+2. **First deploy** – host the site on AWS S3 
+3. **Profile form** – let users enter their career information
+4. **Backend** – build an API with Python and FastAPI
+5. **Database** – save user profiles with PostgreSQL
+6. **Connect it up** – link the frontend to the backend
+7. **CV upload** – upload CVs and pull information out of them
+8. **AI** – analyse job descriptions and write tailored answers
+9. **Dashboard and design** – improve the look and layout
+10. **Browser extension** – autofill application forms on job sites
+
+### Cloud and DevOps (alongside the steps above)
+
+- **HTTPS** – add CloudFront so the site is secure
+- **Infrastructure as code** – set up AWS with Terraform
+- **Automatic deploys** – update the site with GitHub Actions on every push
+- **Docker** – package the backend so it runs the same everywhere
+- **Hosting** – run the backend and database on AWS
+- **Security** – keep secrets out of the code and give each part only the access it needs
+- **Monitoring** – track errors and logs with CloudWatch
+
+## How it's deployed
+
+- The site is currently hosted as a static website on AWS S3, with a public-read bucket policy allowing only reading of the files.
 
 ## Running locally
 
